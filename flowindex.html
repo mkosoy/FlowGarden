@@ -1,0 +1,344 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;FlowGarden ☁️🌱&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* { margin:0; padding:0; box-sizing:border-box; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(#aee1ff, #e8f7ff);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 { margin-bottom: 8px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p { margin-bottom: 18px; opacity:0.8; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Layout */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 900px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 20px rgba(0,0,0,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.panels {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(max-width: 800px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.panels { grid-template-columns: 1fr; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* SKY AREA */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sky {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 360px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(#cce6ff, #e9f4ff);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-right: 1px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cloud {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 2px 10px rgba(0,0,0,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: float 5s ease-in-out infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cloud.selected {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 0 3px #6bb8ff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes float {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>50% { transform: translateY(-12px); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cloud.pop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: pop 0.5s forwards;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes pop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { transform: scale(1); opacity:1; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { transform: scale(0.5); opacity:0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Raindrops */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.drop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #6bb8ff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: drop 1s linear forwards;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes drop {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>0% { opacity:1; transform: translateY(0px); }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>100% { opacity:0; transform: translateY(260px); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Timer panel */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.timer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>#timerDisplay {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #222;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 6px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: monospace;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* GARDEN AREA */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.garden {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #daf7e1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 400px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(6, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tile {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: #0a4723;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 26px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tile.stage1 { background:#085f34; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tile.stage2 { background:#0f8547; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tile.stage3 { background:#3bc45d; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tile.stage4 { background:#83ff9c; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Input */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.inputRow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap:8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom:1px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.inputRow input {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex:1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid #ccc;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:8px 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:#6bb8ff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;☁️ FlowGarden&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;p&gt;Your tasks become clouds. Your focus becomes rain. Your rain grows a garden.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Add task --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="inputRow"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;input id="taskInput" placeholder="Add a task..." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" id="addBtn"&gt;Add&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="panels"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- SKY --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="sky" id="sky"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- GARDEN --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="garden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid" id="gardenGrid"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Timer --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="timer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Focusing on: &lt;span id="selectedTask"&gt;None&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div id="timerDisplay"&gt;25:00&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" id="startBtn"&gt;Start&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" id="resetBtn"&gt;Reset&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let tasks = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let selectedId = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Timer</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let seconds = 25 * 60;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let interval = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sky = document.getElementById("sky");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const garden = document.getElementById("gardenGrid");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const timerDisplay = document.getElementById("timerDisplay");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const selectedTaskLabel = document.getElementById("selectedTask");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Build garden grid (24 tiles)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const tiles = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for (let i = 0; i &lt; 24; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const d = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>d.className = "tile";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>d.dataset.stage = "0";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>garden.appendChild(d);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tiles.push(d);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function addTask() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const text = document.getElementById("taskInput").value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!text) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const id = Date.now().toString();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tasks.push({ id, text });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const cloud = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.className = "cloud";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.dataset.id = id;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.textContent = text;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// random placement</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.style.left = Math.random() * 200 + "px";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.style.top = Math.random() * 200 + "px";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>cloud.onclick = () =&gt; selectCloud(id);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sky.appendChild(cloud);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("taskInput").value = "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function selectCloud(id) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>selectedId = id;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>selectedTaskLabel.textContent = tasks.find(t =&gt; t.id === id).text;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll(".cloud").forEach(c =&gt; c.classList.remove("selected"));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelector(`[data-id='${id}']`).classList.add("selected");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const m = String(Math.floor(seconds / 60)).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const s = String(seconds % 60).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>timerDisplay.textContent = `${m}:${s}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function startTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!selectedId) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("Select a cloud first!");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (interval) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>interval = setInterval(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>seconds--;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>updateTimer();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (seconds &lt;= 0) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>clearInterval(interval);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>interval = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>completeFocus();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function resetTimer() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clearInterval(interval);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>interval = null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>seconds = 25 * 60;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateTimer();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function completeFocus() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const cloud = document.querySelector(`[data-id='${selectedId}']`);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (cloud) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cloud.classList.add("pop");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; cloud.remove(), 500);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>// spawn rain</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; 8; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const d = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.className = "drop";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.left = (parseInt(cloud.style.left) + (Math.random() * 30)) + "px";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.style.top = (parseInt(cloud.style.top) + 20) + "px";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sky.appendChild(d);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>d.addEventListener("animationend", () =&gt; d.remove());</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>growGarden();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>selectedTaskLabel.textContent = "None";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>selectedId = null;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>seconds = 25 * 60;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateTimer();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function growGarden() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const tile = tiles[Math.floor(Math.random() * tiles.length)];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>let stage = parseInt(tile.dataset.stage);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (stage &lt; 4) stage++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tile.dataset.stage = stage;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>tile.className = `tile stage${stage}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tile.textContent = ["","🌱","🌿","🌷","🌳"][stage];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("addBtn").onclick = addTask;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("startBtn").onclick = startTimer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("resetBtn").onclick = resetTimer;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>updateTimer();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
